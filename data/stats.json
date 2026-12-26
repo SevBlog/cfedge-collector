@@ -1,116 +1,116 @@
 {
-  "generated_at": "2026-12-26T08:43:18.730752+00:00",
-  "elapsed": 16.6,
-  "total": 215,
-  "ipv4": 192,
-  "ipv6": 23,
+  "generated_at": "2026-12-26T15:19:50.808079+00:00",
+  "elapsed": 17.33,
+  "total": 98,
+  "ipv4": 89,
+  "ipv6": 9,
   "domains": 0,
-  "measured_latency": 84,
+  "measured_latency": 49,
   "measured_speed": 49,
   "sources": {
     "vvhan": {
       "status": "ok",
-      "records": 49,
+      "records": 50,
       "domains": 0,
-      "elapsed": 0.54,
+      "elapsed": 0.5,
       "error": null
     },
     "nirevil_v4": {
-      "status": "ok",
-      "records": 35,
+      "status": "error",
+      "records": 0,
       "domains": 0,
-      "elapsed": 0.11,
-      "error": null
+      "elapsed": 0.04,
+      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/NiREvil/vless/refs/heads/main/sub/Cf-ipv4.json"
     },
     "nirevil_v6": {
-      "status": "ok",
-      "records": 5,
+      "status": "error",
+      "records": 0,
       "domains": 0,
-      "elapsed": 0.1,
-      "error": null
+      "elapsed": 0.01,
+      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/NiREvil/vless/refs/heads/main/sub/Cf-ipv6.json"
     },
     "mingyu_v4": {
-      "status": "ok",
-      "records": 10,
+      "status": "error",
+      "records": 0,
       "domains": 0,
       "elapsed": 0.01,
-      "error": null
+      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/ymyuuu/IPDB/refs/heads/main/BestCF/bestcfv4.txt"
     },
     "mingyu_v6": {
-      "status": "ok",
-      "records": 9,
+      "status": "error",
+      "records": 0,
       "domains": 0,
       "elapsed": 0.01,
-      "error": null
+      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/ymyuuu/IPDB/refs/heads/main/BestCF/bestcfv6.txt"
     },
     "gslege_speed": {
       "status": "ok",
       "records": 10,
       "domains": 0,
-      "elapsed": 0.08,
+      "elapsed": 0.7,
       "error": null
     },
     "gslege_jp": {
       "status": "ok",
       "records": 19,
       "domains": 0,
-      "elapsed": 0.11,
+      "elapsed": 0.82,
       "error": null
     },
     "gslege_nl": {
-      "status": "ok",
-      "records": 18,
+      "status": "error",
+      "records": 0,
       "domains": 0,
-      "elapsed": 0.09,
-      "error": null
+      "elapsed": 0.01,
+      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/gslege/CloudflareIP/refs/heads/main/NL.txt"
     },
     "gslege_us": {
-      "status": "ok",
-      "records": 20,
+      "status": "error",
+      "records": 0,
       "domains": 0,
-      "elapsed": 0.09,
-      "error": null
+      "elapsed": 0.01,
+      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/gslege/CloudflareIP/refs/heads/main/US.txt"
     },
     "gslege_de": {
-      "status": "ok",
-      "records": 20,
+      "status": "error",
+      "records": 0,
       "domains": 0,
-      "elapsed": 0.11,
-      "error": null
+      "elapsed": 0.01,
+      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/gslege/CloudflareIP/refs/heads/main/DE.txt"
     },
     "gslege_sg": {
       "status": "ok",
       "records": 20,
       "domains": 0,
-      "elapsed": 0.08,
+      "elapsed": 0.15,
       "error": null
     },
     "zhixuanwang": {
       "status": "ok",
       "records": 10,
       "domains": 0,
-      "elapsed": 0.09,
+      "elapsed": 0.13,
       "error": null
     },
     "vps789": {
       "status": "error",
       "records": 0,
       "domains": 0,
-      "elapsed": 0.19,
+      "elapsed": 0.09,
       "error": "HTTPError: 404 Client Error:  for url: https://vps789.com/cfip/?remarks=domain"
     },
     "xinyitang": {
       "status": "ok",
       "records": 0,
       "domains": 0,
-      "elapsed": 10.01,
+      "elapsed": 10.02,
       "error": null
     },
     "tiancheng": {
       "status": "ok",
       "records": 0,
       "domains": 0,
-      "elapsed": 4.98,
+      "elapsed": 4.83,
       "error": null
     }
   }
