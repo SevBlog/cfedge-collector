@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-26T15:19:50.808079+00:00",
-  "elapsed": 17.33,
-  "total": 98,
-  "ipv4": 89,
-  "ipv6": 9,
+  "generated_at": "2026-12-26T19:44:55.837719+00:00",
+  "elapsed": 17.03,
+  "total": 217,
+  "ipv4": 192,
+  "ipv6": 25,
   "domains": 0,
-  "measured_latency": 49,
-  "measured_speed": 49,
+  "measured_latency": 85,
+  "measured_speed": 50,
   "sources": {
     "vvhan": {
       "status": "ok",
       "records": 50,
       "domains": 0,
-      "elapsed": 0.5,
+      "elapsed": 0.54,
       "error": null
     },
     "nirevil_v4": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 35,
       "domains": 0,
-      "elapsed": 0.04,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/NiREvil/vless/refs/heads/main/sub/Cf-ipv4.json"
+      "elapsed": 0.2,
+      "error": null
     },
     "nirevil_v6": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 5,
       "domains": 0,
-      "elapsed": 0.01,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/NiREvil/vless/refs/heads/main/sub/Cf-ipv6.json"
+      "elapsed": 0.2,
+      "error": null
     },
     "mingyu_v4": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 10,
       "domains": 0,
-      "elapsed": 0.01,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/ymyuuu/IPDB/refs/heads/main/BestCF/bestcfv4.txt"
+      "elapsed": 0.0,
+      "error": null
     },
     "mingyu_v6": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 10,
       "domains": 0,
-      "elapsed": 0.01,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/ymyuuu/IPDB/refs/heads/main/BestCF/bestcfv6.txt"
+      "elapsed": 0.07,
+      "error": null
     },
     "gslege_speed": {
       "status": "ok",
       "records": 10,
       "domains": 0,
-      "elapsed": 0.7,
+      "elapsed": 0.18,
       "error": null
     },
     "gslege_jp": {
       "status": "ok",
       "records": 19,
       "domains": 0,
-      "elapsed": 0.82,
+      "elapsed": 0.1,
       "error": null
     },
     "gslege_nl": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 18,
       "domains": 0,
-      "elapsed": 0.01,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/gslege/CloudflareIP/refs/heads/main/NL.txt"
+      "elapsed": 0.21,
+      "error": null
     },
     "gslege_us": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 20,
       "domains": 0,
-      "elapsed": 0.01,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/gslege/CloudflareIP/refs/heads/main/US.txt"
+      "elapsed": 0.11,
+      "error": null
     },
     "gslege_de": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 20,
       "domains": 0,
-      "elapsed": 0.01,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/gslege/CloudflareIP/refs/heads/main/DE.txt"
+      "elapsed": 0.19,
+      "error": null
     },
     "gslege_sg": {
       "status": "ok",
       "records": 20,
       "domains": 0,
-      "elapsed": 0.15,
+      "elapsed": 0.22,
       "error": null
     },
     "zhixuanwang": {
       "status": "ok",
       "records": 10,
       "domains": 0,
-      "elapsed": 0.13,
+      "elapsed": 0.1,
       "error": null
     },
     "vps789": {
       "status": "error",
       "records": 0,
       "domains": 0,
-      "elapsed": 0.09,
+      "elapsed": 0.07,
       "error": "HTTPError: 404 Client Error:  for url: https://vps789.com/cfip/?remarks=domain"
     },
     "xinyitang": {
@@ -110,7 +110,7 @@
       "status": "ok",
       "records": 0,
       "domains": 0,
-      "elapsed": 4.83,
+      "elapsed": 4.8,
       "error": null
     }
   }
