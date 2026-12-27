@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-27T16:40:08.840620+00:00",
-  "elapsed": 16.41,
-  "total": 105,
-  "ipv4": 90,
-  "ipv6": 15,
+  "generated_at": "2026-12-27T21:04:57.764146+00:00",
+  "elapsed": 16.73,
+  "total": 217,
+  "ipv4": 192,
+  "ipv6": 25,
   "domains": 0,
-  "measured_latency": 50,
+  "measured_latency": 85,
   "measured_speed": 50,
   "sources": {
     "vvhan": {
       "status": "ok",
       "records": 50,
       "domains": 0,
-      "elapsed": 0.49,
+      "elapsed": 0.47,
       "error": null
     },
     "nirevil_v4": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 35,
       "domains": 0,
-      "elapsed": 0.04,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/NiREvil/vless/refs/heads/main/sub/Cf-ipv4.json"
+      "elapsed": 0.15,
+      "error": null
     },
     "nirevil_v6": {
       "status": "ok",
@@ -33,64 +33,64 @@
       "status": "ok",
       "records": 10,
       "domains": 0,
-      "elapsed": 0.01,
+      "elapsed": 0.11,
       "error": null
     },
     "mingyu_v6": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 10,
       "domains": 0,
-      "elapsed": 0.01,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/ymyuuu/IPDB/refs/heads/main/BestCF/bestcfv6.txt"
+      "elapsed": 0.1,
+      "error": null
     },
     "gslege_speed": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 10,
       "domains": 0,
-      "elapsed": 0.01,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/gslege/CloudflareIP/refs/heads/main/Cfxyz.txt"
+      "elapsed": 0.1,
+      "error": null
     },
     "gslege_jp": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 19,
       "domains": 0,
-      "elapsed": 0.02,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/gslege/CloudflareIP/refs/heads/main/JP.txt"
+      "elapsed": 0.1,
+      "error": null
     },
     "gslege_nl": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 18,
       "domains": 0,
-      "elapsed": 0.01,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/gslege/CloudflareIP/refs/heads/main/NL.txt"
+      "elapsed": 0.1,
+      "error": null
     },
     "gslege_us": {
       "status": "ok",
       "records": 20,
       "domains": 0,
-      "elapsed": 0.23,
+      "elapsed": 0.11,
       "error": null
     },
     "gslege_de": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 20,
       "domains": 0,
-      "elapsed": 0.01,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/gslege/CloudflareIP/refs/heads/main/DE.txt"
+      "elapsed": 0.1,
+      "error": null
     },
     "gslege_sg": {
       "status": "ok",
       "records": 20,
       "domains": 0,
-      "elapsed": 0.12,
+      "elapsed": 0.1,
       "error": null
     },
     "zhixuanwang": {
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 10,
       "domains": 0,
-      "elapsed": 0.01,
-      "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/ZhiXuanWang/cf-speed-dns/refs/heads/main/ipTop10.html"
+      "elapsed": 0.11,
+      "error": null
     },
     "vps789": {
       "status": "error",
@@ -103,14 +103,14 @@
       "status": "ok",
       "records": 0,
       "domains": 0,
-      "elapsed": 10.02,
+      "elapsed": 10.03,
       "error": null
     },
     "tiancheng": {
       "status": "ok",
       "records": 0,
       "domains": 0,
-      "elapsed": 5.18,
+      "elapsed": 4.85,
       "error": null
     }
   }
