@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-01T02:12:43.374659+00:00",
-  "elapsed": 16.37,
-  "total": 225,
-  "ipv4": 200,
-  "ipv6": 25,
+  "generated_at": "2027-01-01T09:51:24.030220+00:00",
+  "elapsed": 16.98,
+  "total": 207,
+  "ipv4": 183,
+  "ipv6": 24,
   "domains": 0,
-  "measured_latency": 85,
-  "measured_speed": 50,
+  "measured_latency": 84,
+  "measured_speed": 49,
   "sources": {
     "vvhan": {
       "status": "ok",
       "records": 50,
       "domains": 0,
-      "elapsed": 0.29,
+      "elapsed": 0.55,
       "error": null
     },
     "nirevil_v4": {
@@ -26,14 +26,14 @@
       "status": "ok",
       "records": 5,
       "domains": 0,
-      "elapsed": 0.11,
+      "elapsed": 0.08,
       "error": null
     },
     "mingyu_v4": {
       "status": "ok",
       "records": 10,
       "domains": 0,
-      "elapsed": 0.01,
+      "elapsed": 0.08,
       "error": null
     },
     "mingyu_v6": {
@@ -45,7 +45,7 @@
     },
     "gslege_speed": {
       "status": "ok",
-      "records": 10,
+      "records": 1,
       "domains": 0,
       "elapsed": 0.08,
       "error": null
@@ -54,21 +54,21 @@
       "status": "ok",
       "records": 19,
       "domains": 0,
-      "elapsed": 0.08,
+      "elapsed": 0.09,
       "error": null
     },
     "gslege_nl": {
       "status": "ok",
       "records": 18,
       "domains": 0,
-      "elapsed": 0.09,
+      "elapsed": 0.1,
       "error": null
     },
     "gslege_us": {
       "status": "ok",
       "records": 20,
       "domains": 0,
-      "elapsed": 0.11,
+      "elapsed": 0.07,
       "error": null
     },
     "gslege_de": {
@@ -82,35 +82,35 @@
       "status": "ok",
       "records": 20,
       "domains": 0,
-      "elapsed": 0.09,
+      "elapsed": 0.07,
       "error": null
     },
     "zhixuanwang": {
       "status": "ok",
-      "records": 10,
+      "records": 1,
       "domains": 0,
-      "elapsed": 0.13,
+      "elapsed": 0.08,
       "error": null
     },
     "vps789": {
       "status": "error",
       "records": 0,
       "domains": 0,
-      "elapsed": 0.2,
+      "elapsed": 0.22,
       "error": "HTTPError: 404 Client Error:  for url: https://vps789.com/cfip/?remarks=domain"
     },
     "xinyitang": {
       "status": "ok",
       "records": 0,
       "domains": 0,
-      "elapsed": 10.01,
+      "elapsed": 10.02,
       "error": null
     },
     "tiancheng": {
       "status": "ok",
       "records": 0,
       "domains": 0,
-      "elapsed": 4.84,
+      "elapsed": 4.72,
       "error": null
     }
   }
